@@ -1,0 +1,25 @@
+{
+  "name": "appointment-booking-system",
+  "version": "1.0.0",
+  "description": "REST API to register, log in, browse free slots and book appointments (Express 5 + TypeScript + MongoDB)",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "bun --watch src/server.ts",
+    "start": "bun src/server.ts",
+    "test:race": "bun scripts/concurrency-test.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
